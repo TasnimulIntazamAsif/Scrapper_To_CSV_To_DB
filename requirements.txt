@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+playwright==1.55.0
+beautifulsoup4
+requests
+gspread
+google-auth
+psycopg[binary]

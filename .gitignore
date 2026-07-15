@@ -1,0 +1,24 @@
+# --- secrets: NEVER commit these ---
+service_account.json
+*.json.json
+# --- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# --- playwright ---
+playwright-report/
+.cache/
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- local ---
+Leads-Scraper-Template.xlsx
