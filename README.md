@@ -8,7 +8,7 @@ finalized. No n8n, no queue, no external services — one FastAPI process with a
 background poller. Mirroring to an output Google Sheet is optional
 (`WRITE_TO_SHEET`).
 
-## How it works
+## How it works......
 
 ```
 Input sheet (poll every N sec)          <- trigger, unchanged
