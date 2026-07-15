@@ -1,0 +1,16 @@
+# secrets — never bake these into the image
+.env
+service_account.json
+*.json.json
+
+# python cruft
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# local/dev
+.git/
+.gitignore
+*.md
+Leads-Scraper-Template.xlsx
